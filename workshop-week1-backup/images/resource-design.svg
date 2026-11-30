@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 310" role="img" aria-labelledby="title desc">
-  <title id="title">An idea in progress</title><desc id="desc">An open notebook contains an idea sketch, small notes, and a bright light bulb.</desc>
-  <rect width="500" height="310" fill="#f4e4d7"/><circle cx="435" cy="50" r="78" fill="#f4cfa0" opacity=".68"/><path d="M0 257h500v53H0z" fill="#e7d2c1"/>
-  <path d="M79 75c55-18 112-15 171 6v159c-59-22-116-25-171-7z" fill="#fffaf0" stroke="#dcc8b4" stroke-width="3"/><path d="M250 81c55-21 112-25 171-7v158c-59-18-116-15-171 7z" fill="#fdf8ec" stroke="#dcc8b4" stroke-width="3"/>
-  <path d="M250 81v159" stroke="#d5bda8" stroke-width="3"/><path d="M97 111c39-9 79-9 119-1m-119 22c35-7 71-7 106-1m-106 24c38-6 69-7 98-2m-98 24c26-4 49-5 72-3" stroke="#d8d0bd" stroke-width="4" stroke-linecap="round"/>
-  <path d="M298 117c11-25 51-26 62 1 8 20-2 33-14 46-8 9-8 16-8 21h-22c0-10-3-16-10-25-11-13-17-26-8-43z" fill="#f2ca7e" stroke="#c7855d" stroke-width="3"/><path d="M316 191h25m-24 8h23m-20 8h17" stroke="#c7855d" stroke-width="4" stroke-linecap="round"/><path d="M330 102V89m-31 19-10-10m63 10 10-10" stroke="#c7855d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M286 224h100m-88 13h77" stroke="#bdc6ac" stroke-width="4" stroke-linecap="round"/><path d="M412 114c15 10 22 23 22 41m-19 46c17-9 29-7 40 1" fill="none" stroke="#b37e5c" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="430" cy="230" r="8" fill="#7f9a79"/><circle cx="414" cy="245" r="4" fill="#d49169"/><path d="M64 246h372" stroke="#b39075" stroke-width="4" stroke-linecap="round"/>
-</svg>
