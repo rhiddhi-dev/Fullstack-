@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 310" role="img" aria-labelledby="title desc">
+  <title id="title">Connected information</title><desc id="desc">Two tidy data tables connect through shared fields, with a magnifying glass highlighting a detail.</desc>
+  <rect width="500" height="310" fill="#e8e7f2"/><circle cx="65" cy="54" r="77" fill="#f4d9c4" opacity=".7"/><path d="M0 245h500v65H0z" fill="#d6d4e5"/>
+  <rect x="56" y="77" width="192" height="155" rx="7" fill="#faf9ff" stroke="#c6c3dc" stroke-width="3"/><rect x="56" y="77" width="192" height="33" rx="7" fill="#73708f"/><path d="M56 103h192" stroke="#73708f" stroke-width="9"/>
+  <path d="M85 111v121m55-121v121m51-121v121M57 145h190m-190 42h190" stroke="#dddaec" stroke-width="2"/>
+  <path d="M73 92h43m-43 36h27m-27 30h33m-33 30h27m-27 31h36" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".87"/>
+  <path d="M151 128h35m-35 30h39m-39 30h36m-36 31h42" stroke="#777b93" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+  <rect x="290" y="104" width="143" height="119" rx="7" fill="#faf9ff" stroke="#c6c3dc" stroke-width="3"/><rect x="290" y="104" width="143" height="30" rx="7" fill="#9e9ab7"/><path d="M290 128h143" stroke="#9e9ab7" stroke-width="9"/>
+  <path d="M327 136v87m47-87v87m36-87v87M292 164h139m-139 28h139" stroke="#e0ddec" stroke-width="2"/><path d="M308 119h38m-38 32h21m-21 26h27m-27 29h24" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M249 153h38m-7-8 8 8-8 8" fill="none" stroke="#c2876a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="376" cy="221" r="33" fill="#f0d29a" stroke="#fff9ed" stroke-width="7"/><path d="m400 246 27 30" stroke="#7c718f" stroke-width="11" stroke-linecap="round"/><circle cx="376" cy="221" r="14" fill="none" stroke="#fff9ed" stroke-width="4"/><path d="M369 221h14m-7-7v14" stroke="#fff9ed" stroke-width="3"/>
+</svg>
