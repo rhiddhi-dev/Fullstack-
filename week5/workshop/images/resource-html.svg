@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 310" role="img" aria-labelledby="title desc">
+  <title id="title">A page takes shape</title><desc id="desc">A browser window and a marked-up HTML page show the building blocks of a website.</desc>
+  <rect width="500" height="310" fill="#dfe9d9"/><circle cx="411" cy="52" r="77" fill="#f2dcae" opacity=".75"/><path d="M0 256h500v54H0z" fill="#c2d0b8"/>
+  <rect x="61" y="68" width="215" height="174" rx="8" fill="#fffdf7" stroke="#b8c9b5" stroke-width="3"/><path d="M61 91h215" stroke="#d8dfd0" stroke-width="2"/><circle cx="79" cy="80" r="4" fill="#d28b6c"/><circle cx="94" cy="80" r="4" fill="#e4bf75"/><circle cx="109" cy="80" r="4" fill="#7fa18a"/>
+  <rect x="80" y="112" width="74" height="101" rx="4" fill="#e8edf2"/><circle cx="117" cy="146" r="18" fill="#e2b674"/><path d="M95 193c4-19 39-21 44 0" fill="#658678"/>
+  <path d="M171 118h79M171 133h61M171 156h75M171 171h52M171 194h69" stroke="#7b9c7e" stroke-width="7" stroke-linecap="round"/><path d="M171 146h35" stroke="#d3926d" stroke-width="7" stroke-linecap="round"/>
+  <rect x="306" y="92" width="138" height="161" rx="4" fill="#273c3b"/><path d="M325 120h31m-23 17h68m-76 17h59m-59 17h77m-77 17h43m-43 17h66" stroke="#d7e39f" stroke-width="4" stroke-linecap="round"/><path d="M319 121h4m0 17h4m-4 17h4m-4 17h4m-4 17h4m-4 17h4" stroke="#e6a17a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M285 166h18" stroke="#658678" stroke-width="3" stroke-dasharray="3 4"/><circle cx="294" cy="166" r="13" fill="#f7f2dd" stroke="#658678" stroke-width="2"/><path d="M290 166h8m-4-4v8" stroke="#658678" stroke-width="2"/>
+  <path d="M35 261c50-8 78 8 118 1 39-7 69-2 104 2" fill="none" stroke="#92a68a" stroke-width="3" stroke-linecap="round"/>
+</svg>
